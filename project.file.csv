@@ -1,0 +1,12 @@
+Order_date,Product,Category,Region,Sales,Profit,Customers
+2023-01-05,Laptop,Technology,North,50000,5000,Vineet
+2023-01-10,Phone,Technology,West,30000,4000,Ashish
+2023-02-15,Table,Furniture,East,15000,2000,Harshita
+2023-03-20,Chair,Furniture,South,8000,1000,Himasnhu
+2023-04-10,Printer,Technology,North,20000,2500,Vineet
+2023-05-12,Bookcase,Technology,West,12000,1500,Ashish
+2023-06-18,Phone,Furniture,East,28000,3500,Harshita
+2023-07-22,Laptop,Technology,South,52000,6000,Himasnhu
+,,,,,,
+,,,,,,
+,,,,,,
